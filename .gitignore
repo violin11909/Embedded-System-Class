@@ -1,0 +1,16 @@
+# Build
+Debug/
+Release/
+*.o
+*.elf
+*.bin
+*.map
+
+# IDE
+.metadata/
+.settings/
+*.launch
+
+# OS
+.DS_Store
+Thumb.db
